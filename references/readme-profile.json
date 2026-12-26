@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 184｜Hand-drawn Square Everyday Vignette: picks the five to eight most memorable details of a photo and arranges them inside one small square scene box — like a shop window, a kitchen corner or a desk — built from tiles, grids, shelves or a tabletop and broken up by cups, flowers, food and objects. Drawn in naive line and wash: loose, slightly wobbly ink lines, coloured-pencil grain and thin watercolour or gouache that drifts over the lines, in two to four lively colours lifted from the photo against near-white paper, with generous whitespace around the box and a few small hand-set words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-184 or asks for boxed square vignettes, naive line-and-wash still life or cosy everyday illustration from a photo.",
-  "short_description": "方形生活手绘盒景：把照片里的生活细节装进一个方形小场景，用松动线稿和彩铅水彩画出来",
+  "short_description": "木窗台静物·墨线淡彩·旅行藏书票：把照片里的生活细节装进一个方形小场景，用松动线稿和彩铅水彩画出来",
   "zh-CN": {
-    "name": "方形生活手绘盒景",
+    "name": "木窗台静物·墨线淡彩·旅行藏书票",
+    "old_name": "方形生活手绘盒景",
+    "open": "想留住一趟远行，不必铺满整张纸。画中央开扇小木窗，风景留在外头，窗台摆着相机、咖啡和地图。",
+    "points": [
+      {
+        "title": "车开上了窗台",
+        "text": "盘山路望旧金山那张，弯道黑车缩成玩具车停在杯旁，山路变成摊开的地图。视线先被窗外亮橙日落吸过去，往下扫过白杯才撞见这辆小车，远近大小一对比，小方框立马显出纵深。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "人走了，背包压住底角",
+        "text": "山顶望金门大桥那张，原照里的背影没画，背包换成深绿大包挪上了左下窗台。窗外是一片浅淡云雾，四周又留着大片白纸，这块沉甸甸的深色往底角一坐，整个小方框才压得住、不发飘。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "风景照改手绘，想跳出普通写生，可以用「框中框」：纸中央先画方框，框里再嵌一扇木窗，把风景推到窗外，窗台上摆五六件呼应主题的小物，层次和留白一块撑起来。",
+    "trick_prompt": "白纸大留白中画正方形微场景，木窗做成框中框：窗外放缩小风景，窗台摆五六件主题静物；细歪墨线配彩铅水彩轻薄上色，局部手写短句。",
+    "when": "公路、海岸、大桥这类风景照，有人、车或花草能拆成桌上物件的更好。",
     "tagline": "把照片里的生活细节装进一个方形小场景，用松动线稿和彩铅水彩画出来。",
     "look": "照片里最值得记住的 5 到 8 个细节被挑出来，装进一个方形的小场景盒子，像橱窗、厨房一角、店铺一角或书桌一角。盒子里用瓷砖、格子、层板或桌面搭出“大方形套小方形”的秩序，再让杯子、花、食物和器物打破规整。画法是细而歪斜的墨线加彩铅颗粒和薄薄的水彩、水粉，颜色会轻微越线、透底。颜色取照片里 2 到 4 种有生活气的色，如奶油黄、番茄红、湖水蓝、草木绿，配大量近白纸色；盒子外留白充足，配几处带手工误差的小字。",
     "traits": [
