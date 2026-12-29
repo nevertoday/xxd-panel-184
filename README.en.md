@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 184｜Hand-drawn Square Everyday Vignette
+# XXD Panel 184｜Wooden Window Still Life · Pen and Wash · Travel Bookplate
 
 **Packs a photo's everyday details into one small square scene in loose line and coloured-pencil wash.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+To hold on to a long trip, you don't need to fill the whole page. Draw a small wooden casement window in the centre; leave the view outside, and set a camera, coffee and a map on the sill.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="The car rolls onto the sill"><br><strong>The car rolls onto the sill</strong><br>In the winding-road view of San Francisco, the black car on the bend shrinks to toy size and parks beside a cup; the mountain road becomes an unfolded map. Your eye is drawn first to the bright orange sunset outside, then travels down past the white cup before it spots the little car. That contrast in distance and scale gives the small square its depth.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="The person is gone; the backpack anchors the corner"><br><strong>The person is gone; the backpack anchors the corner</strong><br>In the view of the Golden Gate Bridge from the mountaintop, the person seen from behind in the original photo isn't shown. A large, dark green backpack takes its place on the lower-left window sill. Outside the window, pale clouds fade into the distance, with wide areas of white paper all around. The heavy patch of dark colour settles into that bottom corner and keeps the little square grounded.</td>
+  </tr>
+</table>
+
+**Steal this trick:** When you turn a landscape photo into a hand-drawn scene and want to move beyond an ordinary sketch, try a “frame within a frame”: draw a square in the centre of the paper, then set a wooden window inside it. Push the view outside the window, and place five or six small objects that echo the theme on the sill. The layers and open space support each other.
+
+Copy this line:
+
+> On white paper with plenty of open space, draw a small square scene. Make a wooden window a frame within a frame: put a smaller landscape outside the window, and place five or six themed still-life objects on the sill. Use fine, slightly wobbly ink lines, light layers of coloured pencil and watercolour, and a few short handwritten phrases.
+
+**When to use it:** For landscape photos of roads, coasts or bridges, especially ones with people, cars or plants that can become objects on a tabletop.
+
+**Formerly:** Hand-drawn Square Everyday Vignette<br>**Keywords:** Square scene box · Naive linework · Pencil and wash · Everyday still life · Outer whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 184 prompt.
 
-- **What it looks like:** The five to eight most memorable details in your photo are picked out and placed inside a small square scene box, like a shop window, a kitchen corner, a shop counter or a desk. Inside, tiles, grids, shelves or a tabletop set up a square-within-square order that cups, flowers, food and objects then break. It is drawn with thin, slightly crooked ink lines, coloured-pencil grain and thin watercolour or gouache that drifts over the lines and lets the paper show through. Two to four lively colours come from the photo, such as butter yellow, tomato red, lake blue or leaf green, balanced by plenty of near-white paper; the box has generous whitespace around it and a few small, slightly uneven words.
-- **Keywords:** Square scene box · Naive linework · Pencil and wash · Everyday still life · Outer whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

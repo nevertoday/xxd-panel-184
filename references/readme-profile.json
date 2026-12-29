@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 184｜Hand-drawn Square Everyday Vignette: picks the five to eight most memorable details of a photo and arranges them inside one small square scene box — like a shop window, a kitchen corner or a desk — built from tiles, grids, shelves or a tabletop and broken up by cups, flowers, food and objects. Drawn in naive line and wash: loose, slightly wobbly ink lines, coloured-pencil grain and thin watercolour or gouache that drifts over the lines, in two to four lively colours lifted from the photo against near-white paper, with generous whitespace around the box and a few small hand-set words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-184 or asks for boxed square vignettes, naive line-and-wash still life or cosy everyday illustration from a photo.",
+  "skill_description": "XXD Panel 184｜Wooden Window Still Life · Pen and Wash · Travel Bookplate: picks the five to eight most memorable details of a photo and arranges them inside one small square scene box — like a shop window, a kitchen corner or a desk — built from tiles, grids, shelves or a tabletop and broken up by cups, flowers, food and objects. Drawn in naive line and wash: loose, slightly wobbly ink lines, coloured-pencil grain and thin watercolour or gouache that drifts over the lines, in two to four lively colours lifted from the photo against near-white paper, with generous whitespace around the box and a few small hand-set words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-184 or asks for boxed square vignettes, naive line-and-wash still life or cosy everyday illustration from a photo. Formerly Hand-drawn Square Everyday Vignette.",
   "short_description": "木窗台静物·墨线淡彩·旅行藏书票：把照片里的生活细节装进一个方形小场景，用松动线稿和彩铅水彩画出来",
   "zh-CN": {
     "name": "木窗台静物·墨线淡彩·旅行藏书票",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Hand-drawn Square Everyday Vignette",
+    "name": "Wooden Window Still Life · Pen and Wash · Travel Bookplate",
+    "old_name": "Hand-drawn Square Everyday Vignette",
+    "open": "To hold on to a long trip, you don't need to fill the whole page. Draw a small wooden casement window in the centre; leave the view outside, and set a camera, coffee and a map on the sill.",
+    "points": [
+      {
+        "title": "The car rolls onto the sill",
+        "text": "In the winding-road view of San Francisco, the black car on the bend shrinks to toy size and parks beside a cup; the mountain road becomes an unfolded map. Your eye is drawn first to the bright orange sunset outside, then travels down past the white cup before it spots the little car. That contrast in distance and scale gives the small square its depth.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "The person is gone; the backpack anchors the corner",
+        "text": "In the view of the Golden Gate Bridge from the mountaintop, the person seen from behind in the original photo isn't shown. A large, dark green backpack takes its place on the lower-left window sill. Outside the window, pale clouds fade into the distance, with wide areas of white paper all around. The heavy patch of dark colour settles into that bottom corner and keeps the little square grounded.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "When you turn a landscape photo into a hand-drawn scene and want to move beyond an ordinary sketch, try a “frame within a frame”: draw a square in the centre of the paper, then set a wooden window inside it. Push the view outside the window, and place five or six small objects that echo the theme on the sill. The layers and open space support each other.",
+    "trick_prompt": "On white paper with plenty of open space, draw a small square scene. Make a wooden window a frame within a frame: put a smaller landscape outside the window, and place five or six themed still-life objects on the sill. Use fine, slightly wobbly ink lines, light layers of coloured pencil and watercolour, and a few short handwritten phrases.",
+    "when": "For landscape photos of roads, coasts or bridges, especially ones with people, cars or plants that can become objects on a tabletop.",
     "tagline": "Packs a photo's everyday details into one small square scene in loose line and coloured-pencil wash.",
     "look": "The five to eight most memorable details in your photo are picked out and placed inside a small square scene box, like a shop window, a kitchen corner, a shop counter or a desk. Inside, tiles, grids, shelves or a tabletop set up a square-within-square order that cups, flowers, food and objects then break. It is drawn with thin, slightly crooked ink lines, coloured-pencil grain and thin watercolour or gouache that drifts over the lines and lets the paper show through. Two to four lively colours come from the photo, such as butter yellow, tomato red, lake blue or leaf green, balanced by plenty of near-white paper; the box has generous whitespace around it and a few small, slightly uneven words.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "正方形の日常手描き小景",
-    "tagline": "写真の暮らしのディテールを正方形の小さな場面に詰め、ゆるい線と色鉛筆、水彩で描きます。",
+    "name": "木の窓辺の静物・墨線と淡彩・旅の蔵書票",
+    "old_name": "正方形の日常手描き小景",
+    "open": "旅の記憶を残すのに、紙いっぱいに描く必要はありません。中央に開いた小さな木窓を描き、窓の外に景色を残し、窓辺にカメラ、コーヒー、地図を置きます。",
+    "points": [
+      {
+        "title": "車が窓辺にやってきた",
+        "text": "山道からサンフランシスコを望む絵では、カーブを走る黒い車が、おもちゃのように小さくなってカップのそばに停まり、山道は広げた地図に変わっています。まず目に入るのは、窓の外の明るいオレンジ色の夕日です。下へ視線を移して白いカップに目を留めてから、この小さな車に気づきます。近くのものと遠くのもの、大きさの対比で、小さな四角い枠に奥行きが生まれます。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "人影は消えて、隅にはバックパック",
+        "text": "山頂からゴールデンゲートブリッジを望む絵では、元の写真にあった後ろ姿は描かず、深緑の大きなバックパックに置き換えて、窓辺の左下に移しています。窓の外には淡い雲が広がり、まわりには白い紙が大きく残っています。底の隅にどっしりと置かれた濃い色が、小さな四角い枠を安定させ、画面が浮いて見えるのを防いでいます。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "風景写真を手描きに置き換えるとき、ありきたりな写生にしたくないなら「フレーム・イン・フレーム」を使えます。紙の中央にまず四角い枠を描き、その中に木窓をもうひとつ入れて、風景を窓の外に押し出します。窓辺にはテーマに合う小物を5〜6点置き、重なりをつくり、余白も活かして画面に奥行きを出します。",
+    "trick_prompt": "白い紙に大きな余白を残し、正方形の小さな情景を描く。木窓をフレーム・イン・フレームにし、窓の外に縮小した風景を置き、窓辺にテーマに合う静物を5〜6点並べる。細く少し歪んだインク線に、色鉛筆と水彩で淡く彩色し、ところどころに短い手書きの言葉を添える。",
+    "when": "道路、海岸、大橋などの風景写真に向いています。人や車、草花を机の上の小物に置き換えられる写真なら、さらに使いやすいです。",
+    "tagline": "写真に写った暮らしの細部を小さな正方形の情景に詰め込み、ゆるやかな線画と色鉛筆、水彩で描きます。",
     "look": "写真でいちばん記憶に残る細部を五つから八つ選び、ショーウィンドウ、台所の一角、店先、机の上のような正方形の小さな場面の箱に収めます。箱の中はタイル、格子、棚板、テーブルで「大きな四角の中に小さな四角」という秩序をつくり、カップや花、食べ物、器でそれを崩します。描き方は細く少し歪んだ墨線に、色鉛筆の粒子と薄い水彩や不透明水彩を重ねたもので、色は線から少しはみ出し、紙が透けて見えます。色は写真から暮らしの気配のある二から四色、たとえばクリーム色、トマトレッド、湖の青、草木の緑を取り、白に近い紙の色をたっぷり残します。箱の外には十分な余白をとり、手の揺れが残る小さな文字を数か所添えます。",
     "traits": [
-      "正方形の箱景",
+      "正方形の箱庭",
       "素朴な線画",
       "色鉛筆と水彩",
       "日常の静物",
-      "外側の余白"
+      "外側に残す余白"
     ],
     "good": [
       "暮らしの気配がある一角やテーブル：朝食の食卓、台所のカウンター、机、カフェの一角",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "정사각형 일상 손그림 소품",
-    "tagline": "사진 속 생활의 디테일을 작은 정사각형 장면에 담아 느슨한 선과 색연필, 수채로 그립니다.",
+    "name": "나무 창턱 정물 · 먹선 담채 · 여행 장서표",
+    "old_name": "정사각형 일상 손그림 소품",
+    "open": "멀리 다녀온 기억을 남기려고 종이 한 장을 꽉 채울 필요는 없어요. 가운데에 작은 나무 창문을 그리고, 풍경은 창밖으로 보이게 하고, 창턱에는 카메라와 커피, 지도를 놓아요.",
+    "points": [
+      {
+        "title": "창턱으로 올라온 차",
+        "text": "구불구불한 산길에서 샌프란시스코를 바라본 그림에서는 굽은 길 위의 검은 차가 장난감처럼 작게 그려져 컵 옆에 놓여 있고, 산길은 펼쳐진 지도로 바뀌어요. 시선은 먼저 창밖의 밝은 주황빛 노을에 끌렸다가, 아래로 내려와 흰 컵을 스치고 나서야 작은 차를 발견해요. 가까운 것과 먼 것의 크기 차이가 작은 사각 틀 안에 깊이감을 만들어요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "사람은 없고, 배낭은 아래 모서리에",
+        "text": "산꼭대기에서 금문교를 바라본 그림에서는 원래 사진 속 뒷모습을 그리지 않고, 짙은 초록색 큰 배낭으로 바꿔 왼쪽 아래 창턱에 놓았어요. 창밖에는 옅은 구름과 안개가 펼쳐지고, 주변에는 넓은 여백이 남아 있어요. 묵직한 짙은색 배낭이 아래 모서리에 자리 잡으니 작은 사각 틀이 안정감을 얻고 붕 떠 보이지 않아요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "풍경 사진을 손그림으로 바꿀 때 흔한 풍경화 느낌에서 벗어나고 싶다면 '프레임 안의 프레임'을 써 보세요. 종이 가운데에 네모 틀을 그리고, 그 안에 나무 창을 하나 더 넣어 풍경을 창밖에 배치해요. 창턱에는 주제와 어울리는 작은 물건 다섯, 여섯 개를 놓으면, 깊이와 여백이 함께 살아나요.",
+    "trick_prompt": "흰 종이의 넓은 여백, 중앙에 정사각형 미니 장면; 나무 창은 프레임 안의 프레임으로, 창밖에는 축소된 풍경, 창턱에는 주제에 맞는 정물 5~6개 배치; 가늘고 삐뚤한 먹선에 색연필과 수채로 가볍고 얇게 채색, 짧은 손글씨 문구 몇 군데",
+    "when": "도로와 해안, 다리 같은 풍경 사진에 사람이나 차, 꽃과 풀이 있으면 탁자 위 소품으로 옮기기 좋아요.",
+    "tagline": "사진 속 일상의 디테일을 작은 정사각형 장면에 담아, 느슨한 선과 색연필 수채화로 그려요.",
     "look": "사진에서 가장 기억할 만한 디테일 다섯에서 여덟 개를 골라 쇼윈도, 부엌 한쪽, 가게 계산대, 책상 위 같은 작은 정사각형 장면 상자에 담습니다. 상자 안은 타일, 격자, 선반, 테이블로 ‘큰 네모 안의 작은 네모’ 질서를 만들고, 컵과 꽃, 음식, 그릇이 그 질서를 흐트러뜨립니다. 가늘고 조금 삐뚤어진 먹선에 색연필 입자와 얇은 수채나 과슈를 올려 그리며, 색은 선 밖으로 살짝 넘치고 종이가 비쳐 보입니다. 색은 사진에서 생활감 있는 두 가지에서 네 가지, 예를 들어 크림 노랑, 토마토 빨강, 호수 파랑, 풀빛 초록을 가져와 흰색에 가까운 종이색과 넉넉히 섞습니다. 상자 바깥에는 여백을 충분히 두고 손맛이 남은 작은 글자를 몇 군데 둡니다.",
     "traits": [
-      "정사각형 장면 상자",
-      "서툰 선화",
-      "색연필과 수채",
-      "일상 정물",
-      "바깥 여백"
+      "정사각형 상자 장면",
+      "서툴고 소박한 선화",
+      "색연필 수채화",
+      "일상의 정물",
+      "바깥쪽 여백"
     ],
     "good": [
       "생활감이 있는 구석과 테이블: 아침 식탁, 부엌 조리대, 책상, 카페 한쪽",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "مشهد يومي مرسوم داخل مربع",
-    "tagline": "يجمع تفاصيل الحياة اليومية في الصورة داخل مشهد مربع صغير، مرسوم بخطوط حرة وأقلام ملونة وألوان مائية.",
+    "name": "طبيعة صامتة عند النافذة · حبر وألوان خفيفة · بطاقة كتاب للسفر",
+    "old_name": "مشهد يومي مرسوم داخل مربع",
+    "open": "للاحتفاظ بذكرى رحلة بعيدة، لا حاجة إلى ملء الورقة كلها. تُفتح نافذة خشبية صغيرة في وسطها؛ يبقى المشهد خارجها، وتستقر على العتبة كاميرا وفنجان قهوة وخريطة.",
+    "points": [
+      {
+        "title": "السيارة تصعد إلى العتبة",
+        "text": "في صورة الطريق الجبلي المطل على سان فرانسيسكو، تصغر السيارة السوداء عند المنعطف حتى تبدو لعبة، وتقف بجانب الفنجان، بينما يتحول الطريق الجبلي إلى خريطة مفتوحة. يجذب العين أولاً ضوء الغروب البرتقالي المضيء خارج النافذة، ثم تهبط نحو الفنجان الأبيض، فتلتقي بالسيارة الصغيرة. هذا التباين بين البعيد والقريب، وبين الكبير والصغير، يمنح الإطار المربع عمقاً فوراً.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "غاب الشخص، واستقرّت حقيبة الظهر عند الركن",
+        "text": "في صورة القمة المطلة على جسر البوابة الذهبية، لم يُرسم الشخص الظاهر من الخلف في الصورة الأصلية؛ واستُعيض عن صورته بحقيبة ظهر كبيرة خضراء داكنة نُقلت إلى عتبة النافذة في أسفل اليسار. خارج النافذة تمتد سحب باهتة، وتبقى حولها مساحة واسعة من الورق الأبيض. يستقر هذا اللون الداكن الثقيل عند الركن السفلي، فيثبت الإطار الصغير كله ويمنعه من أن يبدو طافياً.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "حوّل صورة المنظر إلى رسم يدوي؛ وللخروج من شكل الرسم المعتاد، يمكن استخدام «إطار داخل إطار»: ارسم مربعاً أولاً في وسط الورقة، ثم أدرج داخله نافذة خشبية، وادفع المنظر إلى خارجها. ضع على العتبة خمسة أو ستة أشياء صغيرة ترتبط بالموضوع؛ فهي تمنح المشهد عمقاً وتُبقي فيه مساحات بيضاء في الوقت نفسه.",
+    "trick_prompt": "ارسم مشهداً مربعاً صغيراً وسط مساحة واسعة من الورق الأبيض. اجعل النافذة الخشبية إطاراً داخل إطار: ضع منظراً مصغراً خارج النافذة، ورتّب على العتبة خمسة أو ستة أشياء صغيرة مرتبطة بموضوع الصورة. استخدم خطوط حبر رفيعة وغير منتظمة، مع تلوين خفيف بأقلام التلوين الخشبية والألوان المائية، وأضف جُملاً قصيرة مكتوبة يدوياً في مواضع قليلة.",
+    "when": "يناسب صور المناظر مثل الطرق والسواحل والجسور، ويكون أفضل حين يمكن تحويل شخص أو سيارة أو نباتات إلى أشياء على طاولة.",
+    "tagline": "يحوّل تفاصيل الحياة اليومية في الصورة إلى مشهد مربع صغير، مرسوم بخطوط حرة وأقلام تلوين خشبية وألوان مائية.",
     "look": "تُنتقى من صورتك خمس إلى ثماني تفاصيل هي الأجدر بالتذكر، وتوضع داخل صندوق مشهد مربع صغير يشبه واجهة متجر أو ركن مطبخ أو منضدة دكان أو سطح مكتب. في الداخل تصنع البلاطات والشبكات والرفوف أو سطح الطاولة نظام «مربع داخل مربع»، ثم تكسره الأكواب والزهور والطعام والأواني. الرسم بخطوط حبر رفيعة مائلة قليلاً، مع حبيبات الأقلام الملونة وطبقات رقيقة من الألوان المائية أو الغواش تتجاوز الخطوط قليلاً ويظهر الورق من تحتها. تُؤخذ من الصورة لونان إلى أربعة ألوان مفعمة بالحياة، مثل الأصفر الزبدي والأحمر الطماطمي والأزرق البحيري والأخضر العشبي، مع مساحات كثيرة بلون الورق القريب من الأبيض، وفراغ واسع حول الصندوق، وكلمات صغيرة قليلة فيها أثر اليد.",
     "traits": [
-      "صندوق مشهد مربع",
-      "خطوط عفوية",
-      "أقلام ملونة ومائية",
+      "مشهد داخل صندوق مربع",
+      "خطوط مرسومة بعفوية",
+      "أقلام تلوين خشبية وألوان مائية",
       "طبيعة صامتة يومية",
-      "فراغ خارجي"
+      "مساحة بيضاء خارجية"
     ],
     "good": [
       "أركان وطاولات فيها أثر الحياة اليومية: مائدة إفطار، سطح مطبخ، مكتب، ركن مقهى",
